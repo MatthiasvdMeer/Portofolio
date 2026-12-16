@@ -14,7 +14,8 @@ body {
     margin: 0;
     min-height: 100vh;
     font-family: Arial, Helvetica, sans-serif;
-    background: #f7f7f5;
+    background-image: url('../../IMG/Delicate Orange Curves on White.png');
+    background-repeat:round;
 }
 
 .site-header {
@@ -118,6 +119,7 @@ body {
     max-width: 1080px;
     margin: 200px auto;
     padding: 0 32px;
+    background: rgba(255, 255, 255, 0.96);
 }
 
 .overmij-image {
