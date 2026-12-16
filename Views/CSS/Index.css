@@ -3,7 +3,7 @@ html {
 }
 
 section[id] {
-    scroll-margin-top: 120px;
+    scroll-margin-top: 300px;
 }
 
 * {
@@ -79,14 +79,15 @@ body {
     font-size: 0.9rem;
     font-weight: 500;
     text-decoration: none;
-    border-bottom: 2px solid transparent;
+    border-bottom: 2px solid;
+    border-bottom-color: rgb(255, 119, 0);
 }
 
 .main-nav a:hover,
 .main-nav a:focus-visible,
 .main-nav a.active {
     color: #20211f;
-    border-bottom-color: rgb(255, 119, 0);
+    border-bottom-color: rgb(0, 0, 0);
 }
 
 .main-nav a:focus-visible {
@@ -115,7 +116,7 @@ body {
     align-items: center;
     gap: clamp(36px, 7vw, 88px);
     max-width: 1080px;
-    margin: 72px auto;
+    margin: 200px auto;
     padding: 0 32px;
 }
 
@@ -165,7 +166,7 @@ body {
 
 .skills {
     max-width: 1120px;
-    margin: 128px auto 96px;
+    margin: 300px auto 96px;
     padding: 0 32px;
     scroll-margin-top: 24px;
 }
@@ -229,7 +230,7 @@ body {
 
 .projecten {
     max-width: 1120px;
-    margin: 128px auto 96px;
+    margin: 400px auto 96px;
     padding: 0 32px;
     scroll-margin-top: 24px;
 }
@@ -305,10 +306,20 @@ body {
 
 .project-preview iframe {
     display: block;
-    width: 100%;
-    height: 100%;
+    width: 300%;
+    height: 300%;
     border: 0;
     pointer-events: none;
+    transform: scale(0.3333);
+    transform-origin: top left;
+}
+
+.project-preview img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 35%;
 }
 
 .projecten-item h2 {
